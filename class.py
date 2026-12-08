@@ -1,6 +1,6 @@
 # object oriented programming is a approach of solving a problem by creating an object.
 # this principel focuses on using reuseable codes
-# class is a blue print type which is blank and once it is filled object is formed
+# class is a blue print type which is blank and once it is filled object is formed 
 
 class employee:
     language = "Py" # this is a class attribute 
