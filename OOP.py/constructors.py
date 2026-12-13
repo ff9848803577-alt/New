@@ -8,8 +8,8 @@ It cant return any value other than None"""
 # 1. Defult constructor: It doesnt accept any arguments from the object and has only one argument, self in the constructor
 
 class Details:
-    def __init__(self):
-        print("This is a default constructor")
+    def __init__(self): #  init is a dunder method which is automatically called when an object is created
+        print("This will be auto called or printed")
 obj1= Details()
 
 # 2. Parameterized constructor: It accepts arguments along with self and cant be used inside the class to assign the values to the data members.
